@@ -98,6 +98,7 @@ AWS_PROFILE=<팀 계정 프로필> python -m gunggeum_stt.be_export --register  
 | Translate 사용자 지정 용어집 `gungeum-ko` (329행, ko→en·th) | 백엔드 `TRANSLATE_TERMINOLOGY=gungeum-ko` |
 | `gunggeum_stt/data/translate_terms.csv` — 카드 표기 329행(묶음 표기 55행은 `translate_split_names.csv`의 이름별 표기로: 세자 → Seja (Crown Prince) 등. 창건·중건·재건·복원·소실은 묶음 그대로) + 일반 단어 32개(`translate_plain_words.csv`: 왕 → the king, 광화문광장 → Gwanghwamun Square, 세종 → King Sejong 등) | 백엔드가 복사해 번역 전 바꿔 넣기에 사용 |
 | `gunggeum_stt/data/notice_plain_words.csv` — 공지에서 감싸지 않을 용어 14개(대비·부재·조회·동반·보물·국보·복원·조정 등. 바로 앞 어절에 다른 용어 이름이 있으면 백엔드가 감쌈) | 백엔드 공지 번역에서 일반 낱말로 두기 |
+| `gunggeum_stt/luna_correct.py` — 받아쓰기 보정 `luna_correct(문장, 위치별 용어 목록)`. 서버 교정 뒤에 GPT-6 Luna로 한 번 더 고침(11/22 측정 설정 그대로: 조용한 녹음 글자 오류율 3.74% → 3.20%, 전각 이름 96.2% → 98.5%, 문장당 평균 1.74초). 오류·3초 초과·답 모양이 틀리면 받은 문장을 그대로 돌려줌 | 백엔드에 복사를 요청할 것: `pipeline.py`의 `correct()` 다음에 부르고, 키는 질문하기와 같은 `OPENAI_API_KEY`를 씀 (아직 서버에 없음) |
 
 `dist/be/vocab/*.txt` 는 콘솔의 "단어집 생성 → 파일 업로드"에 그대로 올릴 수 있는 표 형식이다(키 없이 손으로 올릴 때).
 위치 이름과 POI 대응 규칙은 `gunggeum_stt/be_export.py` 머리말 참고. POI 목록(`data/pois.json`)이 바뀌면 다시 받아 넣는다.
