@@ -41,10 +41,10 @@ async def luna_correct(text_ko: str, terms: list[str], client=None, timeout: flo
     global _client
     if not terms or not text_ko.strip():
         return text_ko
-    if client is None:
-        _client = _client or make_client()
-        client = _client
     try:
+        if client is None:  # 키·패키지가 없어 만들지 못해도 아래 except 로 받은 문장을 돌려줌
+            _client = _client or make_client()
+            client = _client
         res = await asyncio.wait_for(client.responses.create(
             model=MODEL, reasoning={"effort": "none"}, max_output_tokens=256, instructions=SYSTEM,
             input=f"용어 목록: {', '.join(terms)}\n문장: {text_ko}",

@@ -76,6 +76,14 @@ async def test_no_terms_skips_call():
     assert c.responses.calls == []
 
 
+async def test_no_key_keeps_input(monkeypatch):
+    """기본 클라이언트를 만들다 실패해도(키 없음·패키지 없음) 예외 대신 받은 문장"""
+    monkeypatch.setitem(sys.modules, "openai", types.SimpleNamespace(AsyncOpenAI=lambda **kw: None))
+    monkeypatch.delenv("OPENAI_API_KEY", raising=False)
+    monkeypatch.setattr(lc, "_client", None)
+    assert await lc.luna_correct(HEARD, TERMS) == HEARD
+
+
 def test_default_client_uses_server_key_without_retries(monkeypatch):
     made = {}
 
