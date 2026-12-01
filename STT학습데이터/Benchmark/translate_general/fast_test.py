@@ -21,8 +21,16 @@ import notice_translate_eval as N  # noqa: E402
 
 OUT = HERE / "results" / "fast_test.jsonl"
 PRICE = {"default": (0.10, 0.50), "fast": (0.20, 1.00)}  # 달러 / 100만 토큰 (입력, 출력)
-KEY = next(l.split("=", 1)[1].strip().strip("\"'") for l in (Path.home() / ".config/gungeum/openai.env").read_text().splitlines()
-           if l.startswith("OPENAI_API_KEY="))
+_key = None
+
+
+def key():
+    """OpenAI 키. 실제로 부를 때만 읽어, 결과만 다시 보는 명령(e2e_fast.py --report 등)은 키 파일 없이도 돎"""
+    global _key
+    if _key is None:
+        _key = next(l.split("=", 1)[1].strip().strip("\"'") for l in (Path.home() / ".config/gungeum/openai.env").read_text().splitlines()
+                    if l.startswith("OPENAI_API_KEY="))
+    return _key
 
 
 def call(text, lang, tier):
@@ -32,7 +40,7 @@ def call(text, lang, tier):
     if tier == "fast":
         body["service_tier"] = "fast"
     req = urllib.request.Request("https://api.openai.com/v1/responses", json.dumps(body).encode(),
-                                 {"Content-Type": "application/json", "Authorization": f"Bearer {KEY}"})
+                                 {"Content-Type": "application/json", "Authorization": f"Bearer {key()}"})
     t = time.perf_counter()
     try:
         with urllib.request.urlopen(req, timeout=60) as r:

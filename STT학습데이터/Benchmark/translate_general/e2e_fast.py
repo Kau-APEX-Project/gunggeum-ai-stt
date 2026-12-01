@@ -65,7 +65,7 @@ def correct(text, terms):
             "text": {"format": {"type": "json_schema", "name": "out", "schema": C.SCHEMA, "strict": True}},
             "service_tier": "fast"}
     req = urllib.request.Request("https://api.openai.com/v1/responses", json.dumps(body).encode(),
-                                 {"Content-Type": "application/json", "Authorization": f"Bearer {F.KEY}"})
+                                 {"Content-Type": "application/json", "Authorization": f"Bearer {F.key()}"})
     t = time.perf_counter()
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
