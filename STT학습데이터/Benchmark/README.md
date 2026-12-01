@@ -21,7 +21,7 @@
 | `run_live.sh`, `compare_live.py` | 녹음 → STT → 후처리 실시간 재측정 → `results_live/`, 저장된 전사와 비교 `results_live/compare.csv` |
 | `run_loo.sh` | 그 문장을 뺀 사전(Whisper·Qwen3-ASR)과 Qwen3-ASR 붕괴 방지 조건 측정 → `results/*+loo*.jsonl`, `*-guard.jsonl` |
 | `charts.py` | 보고서 그래프 (`report_assets/term_recall.png`, `latency_paths.png`, `postcorrect_threshold.png`) |
-| `make_pdf.py` | 보고서 Markdown → PDF (Chrome 헤드리스, `python make_pdf.py <보고서.md>`) |
+| `make_pdf.py` | 보고서 Markdown → PDF (Chrome 헤드리스, `python make_pdf.py <보고서.md>`, 짧은 보고서는 `--flow`로 장마다 새 쪽을 넘기지 않음) |
 | `STT_벤치마크_결과보고서.md` / `.pdf` | 결과 보고서 v1 (MacBook Pro 기준) |
 | `STT_벤치마크_결과보고서_v2.md` / `.pdf` | 결과 보고서 v2 (핸드폰에서 쓰는 경로별·장비별) |
 | `rename_log.csv` | 녹음 파일명 정리 전후 대응표 |
@@ -33,6 +33,30 @@
 | `luna_translate_eval.py` | GPT-6 Luna로 자막 번역: 교정+번역 한 번(`--mode once`) / 서버 용어 고정 코드 안에서 번역만(`--mode wrap`). 용어 표기·한글이 남은 문장·시간 → `results_luna_translate/` (`--report`는 과금 없이 채점만) |
 | `STT_주간보고_보정모델비교_공지번역.md` / `.pdf` | 받아쓰기 보정 모델 비교(LFM3·Haiku 5.5·GPT-6 Luna), 공지 자동 번역 개선, 번역 용어 표 정비 |
 | `STT_Luna_자막번역_시험_보고서.md` / `.pdf` | GPT-6 Luna가 Amazon Translate를 대신할 수 있는지 (용어 표기·잘못 나온 번역·요금) |
+| `translate_general/` | 12/1 자막 번역 원인·해결 측정 (아래 표). 과금하는 스크립트는 결과를 한 건마다 저장하고 다시 돌리면 이어 함 |
+
+## 자막 번역 원인·해결 측정 (`translate_general/`, 2026-12-01)
+
+번역 뜻을 Sonnet이 문장마다 채점(`judge/RUBRIC.md`: 맞음·조금 어긋남·틀림, 틀린 곳 종류)해 지금 서비스(Translate + 용어 감싸기)와 Luna 번역을 견줌.
+결론: 용어 감싸기는 그대로 두고 번역기만 GPT-6 Luna(빠른 처리)로 바꾸면 해설 300문장 뜻 맞음 영어 168 → 291, 태국어 154 → 281
+(→ `gunggeum_stt/luna_translate.py`).
+
+| 파일 | 역할 |
+|---|---|
+| `src300.jsonl`, `split.json`, `make_src.py` | 해설 300문장과 위치별 다듬기용(tune)·채점용(score) 나누기 |
+| `pilot_*.jsonl`, `batch_variants_*.jsonl`, `batch_new_*.jsonl`, `ids_variants_*.txt`, `check_eval.py` | 일반화 확인용 평가 문장(말투를 바꾼 문장, 처음 보는 이름이 든 문장)과 검사 |
+| `baseline.py`, `baseline_report.py`, `judge/` | 기준선: 300문장 × 영어·태국어를 Translate 그대로 / 지금 서비스로 번역하고 채점 → `results/baseline300*` |
+| `ntag_test.py` | 용어를 한국어 그대로 두고 번호 표시만 붙이는 시험 (Translate가 표시를 엉뚱한 낱말에 붙여 실패) → `results/ntag_test.jsonl` |
+| `luna_compare_report.py`, `judge_luna/` | 지금 서비스 대 Luna 번역(11/27 `results_luna_translate/ref300_*_wrap_raw.jsonl`) 채점 → `results/luna_compare_summary.md` |
+| `fast_test.py` | OpenAI 빠른 처리(`service_tier="fast"`) 대 일반 처리 지연 → `results/fast_test*.jsonl` |
+| `e2e_fast.py`, `judge_e2e/` | 조용한 녹음 180문장에서 Luna 교정과 Luna 번역을 빠른 처리로 동시에 부르고, 교정이 문장을 바꾸면 Translate. 교정 오류율·시간·자막 채점 → `results/e2e_fast_quiet.jsonl` |
+| `ctx_eval.py`, `score_ctx.py` | (실패) Luna 교정 호출이 번역기용 한국어도 함께 내는 방식 — 교정 악화·3초 초과 → `results/cer_quiet.jsonl` |
+| `nova_step1.py` | (실패) Bedrock Nova Micro 맥락 번역 — 태국어에 한글이 섞임 → `results/nova_*` |
+
+스크립트는 백엔드 번역 코드 사본 `translate_general/be_api/`를 불러 씀(저장소에 넣지 않음). 만드는 법:
+`git -C <gunggeum-be> archive 131bf48 api/app api/data api/vendor | tar -x -C translate_general/be_api --strip-components=1`
+뒤 `cp gunggeum_stt/data/translate_terms.csv translate_general/be_api/data/`.
+OpenAI 키는 `~/.config/gungeum/openai.env`, AWS는 팀 계정 프로필.
 
 ## 실행
 

@@ -23,7 +23,9 @@ log = logging.getLogger(__name__)
 
 MODEL = "gpt-6-luna"
 SERVICE_TIER = "fast"  # 빠른 처리(단가 2배). 12/1 측정: 한 번 열에 아홉 영어 1.89초·태국어 1.99초 (일반 처리 5.30·3.29초)
-TIMEOUT = 3.0  # 초. 서버의 Luna 교정과 같은 한도
+# 초. 늦으면 Translate 로 다시 번역하므로 말 끝 → 자막 최악은 받아쓰기 0.8 + 한도 + Translate 약 0.24 ≈ 3.04초.
+# 12/1 녹음 180문장 중 교정이 안 바꾼 140문장에서 이 한도를 넘어 Luna 번역을 버리는 문장 19개 (3.0초면 1개지만 최악 4.04초)
+TIMEOUT = 2.0
 LANG = {"en": "영어", "th": "태국어"}
 # 11/27·12/1 측정(STT학습데이터/Benchmark/luna_translate_eval.py WRAP_SYSTEM)과 같은 지시문
 SYSTEM = ("너는 경복궁 해설 자막 번역기다. 한국어 문장을 {lang}로 자연스럽게 번역한다. "

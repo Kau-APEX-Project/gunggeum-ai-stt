@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "src": "1872년 태조의 존호를 올리면서, 태조와 원종의 어진을 모사하려고 이곳에 잠시 봉안했습니다.",
+ "out": "In 1872, when the posthumous title of the founder was elevated, portraits of the founder and King Yuanjong were temporarily enshrined here for the purpose of making copies.",
+ "sec": 0.463,
+ "usage": {
+  "inputTokens": 159,
+  "outputTokens": 37,
+  "totalTokens": 196
+ },
+ "latencyMs": 410
+}

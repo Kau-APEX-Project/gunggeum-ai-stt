@@ -46,7 +46,7 @@ async def test_returns_translation_with_marks_kept():
 
 
 async def test_request_settings():
-    """12/1 빠른 처리 측정(저장소 밖 STT학습데이터/Benchmark/translate_general/e2e_fast.py)과 같은 설정.
+    """12/1 빠른 처리 측정(STT학습데이터/Benchmark/translate_general/e2e_fast.py)과 같은 설정.
     단 연도 표시는 떼고 보냄(측정 때는 붙여 보냈음) — test_year_marks_removed_before_sending"""
     c = client(output_text=answer(TH))
     await lt.luna_translate(WRAPPED, "th", client=c)
@@ -126,6 +126,12 @@ async def test_no_key_returns_none(monkeypatch):
     monkeypatch.delenv("OPENAI_API_KEY", raising=False)
     monkeypatch.setattr(lt, "_client", None)
     assert await lt.luna_translate(WRAPPED, "en") is None
+
+
+def test_timeout_keeps_worst_case_near_3s():
+    """늦으면 Translate 로 다시 번역하므로 최악은 받아쓰기 0.8 + 한도 + Translate 약 0.24초.
+    한도 2초면 약 3.04초 (12/1 녹음 180문장 중 교정이 안 바꾼 140문장에서 Luna 번역을 버리는 문장 19개)"""
+    assert lt.TIMEOUT == 2.0
 
 
 def test_default_client_uses_server_key_without_retries(monkeypatch):
