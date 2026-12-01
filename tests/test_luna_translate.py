@@ -46,7 +46,8 @@ async def test_returns_translation_with_marks_kept():
 
 
 async def test_request_settings():
-    """12/1 빠른 처리 측정(translate_general/e2e_fast.py)과 같은 요청"""
+    """12/1 빠른 처리 측정(저장소 밖 STT학습데이터/Benchmark/translate_general/e2e_fast.py)과 같은 설정.
+    단 연도 표시는 떼고 보냄(측정 때는 붙여 보냈음) — test_year_marks_removed_before_sending"""
     c = client(output_text=answer(TH))
     await lt.luna_translate(WRAPPED, "th", client=c)
     (kw,) = c.responses.calls
@@ -66,6 +67,12 @@ async def test_year_marks_removed_before_sending():
     (kw,) = c.responses.calls
     assert kw["input"].startswith("1890년에 ")
     assert '<span translate="no">Sinjeongwanghu</span>' in kw["input"]  # 용어 표시는 그대로
+
+
+async def test_changed_year_returns_none():
+    """연도 표시를 떼고 보내므로 Luna 가 연도를 바꾸면(태국 불기 2433 등) 버림 → Translate 로 번역"""
+    th_buddhist = TH.replace("1890", "2433")
+    assert await lt.luna_translate(WRAPPED, "th", client=client(output_text=answer(th_buddhist))) is None
 
 
 async def test_doubled_json_reads_first():
@@ -91,7 +98,8 @@ async def test_other_script_returns_none(bad):
 ])
 async def test_explanatory_marks_kept(lang, ok):
     """뜻을 풀이하려고 괄호·따옴표 안에 홀로 둔 한자, 영어 낱말의 악센트는 섞인 글자로 보지 않음"""
-    assert await lt.luna_translate(WRAPPED, lang, client=client(output_text=answer(ok))) == ok
+    no_year = '<span translate="no">Jibokjae</span>는 작은 도서관으로 고쳤습니다.'  # 연도 검사와 섞이지 않게
+    assert await lt.luna_translate(no_year, lang, client=client(output_text=answer(ok))) == ok
 
 
 async def test_thai_in_english_returns_none():

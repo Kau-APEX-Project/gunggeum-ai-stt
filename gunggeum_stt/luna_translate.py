@@ -5,7 +5,7 @@
   out = await luna_translate(wrapped, lang)          # None 이면 지금처럼 Translate 로 번역
   subtitle = unwrap_terms(out, marks)                 # 감싼 표시 → 그 언어 카드 표기
 
-근거 (STT학습데이터/Benchmark/STT_번역_원인과_해결_보고서.md, 12/1)
+근거 (12/1 「해설 자막 번역: 틀리는 원인과 해결 방법」 보고서 — 이 저장소 밖 산학프로젝트/STT학습데이터/Benchmark/STT_번역_원인과_해결_보고서.md)
   해설 300문장 뜻 채점: 맞음 영어 168 → 291, 태국어 154 → 281 (Translate → Luna). 로마자 토막이 문장 짜임을 무너뜨리던
   오류(영어 59곳 → 4곳)와 같은 소리 다른 뜻 오류(57곳 → 2곳)가 함께 줄어듦.
   빠른 처리(service_tier fast)로 Luna 교정과 동시에 부르면 조용한 녹음 180문장에서 번역 단계 끝 열에 아홉 2.10초.
@@ -51,8 +51,14 @@ def make_client():
     return AsyncOpenAI(api_key=os.environ["OPENAI_API_KEY"], timeout=TIMEOUT, max_retries=0)
 
 
-def clean(out: str, lang: str) -> bool:
-    """번역문에 다른 언어 글자가 섞이지 않았는가 (영어에 태국 문자도 섞이면 안 됨)"""
+YEAR = re.compile(r"(?<!\d)\d{4}(?!\d)")
+
+
+def clean(out: str, lang: str, text: str = "") -> bool:
+    """번역문에 다른 언어 글자가 섞이지 않았고(영어에 태국 문자도 안 됨), 원문의 네 자리 연도가 모두 남았는가.
+    연도 보호 표시를 떼고 보내므로 Luna 가 연도를 바꾸면(태국 불기 등) 여기서 거름"""
+    if any(y not in out for y in YEAR.findall(text)):
+        return False
     out = HANJA_NOTE.sub("", out)
     return not OTHER.search(out) and not (lang == "en" and THAI.search(out))
 
@@ -73,7 +79,7 @@ async def luna_translate(text: str, lang: str, client=None, timeout: float = TIM
     except Exception as e:
         log.warning("Luna 번역 실패, Translate 로 번역함: %r", e)
         return None
-    if not out or not clean(out, lang):
-        log.warning("Luna 번역문이 비었거나 다른 언어 글자가 섞여 Translate 로 번역함: %r", out[:80])
+    if not out or not clean(out, lang, text):
+        log.warning("Luna 번역문이 비었거나 다른 언어 글자가 섞였거나 연도가 바뀌어 Translate 로 번역함: %r", out[:80])
         return None
     return out
