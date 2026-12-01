@@ -50,6 +50,7 @@
 | `luna_compare_report.py`, `judge_luna/` | 지금 서비스 대 Luna 번역(11/27 `results_luna_translate/ref300_*_wrap_raw.jsonl`) 채점 → `results/luna_compare_summary.md` |
 | `fast_test.py` | OpenAI 빠른 처리(`service_tier="fast"`) 대 일반 처리 지연 → `results/fast_test*.jsonl` |
 | `e2e_fast.py`, `judge_e2e/` | 조용한 녹음 180문장에서 Luna 교정과 Luna 번역을 빠른 처리로 동시에 부르고, 교정이 문장을 바꾸면 Translate. 교정 오류율·시간·자막 채점 → `results/e2e_fast_quiet.jsonl` |
+| `gen_test.py`, `gen_report.py`, `judge_gen/` | 일반화 확인 (12/2): 다듬을 때 보지 않은 채점용 107문장(말투 변형 67 + 처음 보는 이름 40) × 영어·태국어를 지금 서비스와 `luna_translate` 그대로(2초 한도·코드 검사, None 이면 Translate)로 번역하고 순서를 섞어 채점. Luna가 더 나은 문장 영어 46·태국어 55, 더 나쁜 문장 0 → `results/gen_test.jsonl`, `results/gen_test_summary.md`. 이때 `be_api`의 용어표는 '유구' 태국어 표기를 고치기 전 것 |
 | `ctx_eval.py`, `score_ctx.py` | (실패) Luna 교정 호출이 번역기용 한국어도 함께 내는 방식 — 교정 악화·3초 초과 → `results/cer_quiet.jsonl` |
 | `nova_step1.py` | (실패) Bedrock Nova Micro 맥락 번역 — 태국어에 한글이 섞임 → `results/nova_*` |
 
