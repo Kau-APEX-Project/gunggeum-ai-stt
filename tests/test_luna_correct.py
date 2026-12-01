@@ -49,6 +49,14 @@ async def test_request_matches_measured_settings():
     assert fmt["schema"]["required"] == ["corrected"]
 
 
+async def test_request_uses_fast_tier():
+    """번역과 동시에 돌려도 3초 안에 들도록 빠른 처리로 부름 (12/1 측정: 교정 열에 아홉 1.81초)"""
+    c = client(output_text=json.dumps({"corrected": HEARD}, ensure_ascii=False))
+    await lc.luna_correct(HEARD, TERMS, client=c)
+    (kw,) = c.responses.calls
+    assert kw["service_tier"] == "fast"
+
+
 async def test_doubled_json_reads_first():
     """같은 JSON 이 두 번 이어 붙어 올 때 (gunggeum-be ask.py llm_json 과 같은 처리)"""
     one = json.dumps({"corrected": "임진왜란에 소실됐다가 다시 지었습니다"}, ensure_ascii=False)
