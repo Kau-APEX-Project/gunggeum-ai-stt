@@ -15,6 +15,7 @@ from markdown.extensions.toc import slugify_unicode
 
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "STT_벤치마크_결과보고서.md")
+FLOW = "--flow" in sys.argv  # 짧은 보고서: 장마다 새 쪽으로 넘기지 않음 (기본은 지금처럼 넘김)
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 CSS = """
@@ -55,7 +56,8 @@ def main():
     body = markdown.markdown(md, extensions=["tables", "attr_list", "toc"],
                              extension_configs={"toc": {"toc_depth": "2-3", "slugify": slugify_unicode}})
     body = re.sub(r"(\d%?) → (\d)", "\\1&nbsp;→&nbsp;\\2", body)  # 표 안의 '전 → 후' 수치가 줄바꿈되지 않게
-    html = f"<!doctype html><html lang='ko'><head><meta charset='utf-8'><style>{CSS}</style></head><body>{body}</body></html>"
+    css = CSS.replace("break-before: page;", "") if FLOW else CSS
+    html = f"<!doctype html><html lang='ko'><head><meta charset='utf-8'><style>{css}</style></head><body>{body}</body></html>"
 
     tmp = Path(tempfile.mkdtemp(prefix="stt_report_"))
     try:

@@ -1,0 +1,150 @@
+{"id": "U001", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U002", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U003", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U004", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "주작", "got": "(없음)", "type": "빠짐"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U005", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "관아 같은", "got": "the same pages as", "type": "같은소리다른뜻"}, {"ko": "(없음)", "got": "Gwana (site of government office)", "type": "덧붙임"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U006", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U007", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U008", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U009", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U010", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "목조로", "got": "(없음)", "type": "빠짐"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U011", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U012", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "단", "got": "column", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U013", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "동문", "got": "alumnus", "type": "같은소리다른뜻"}, {"ko": "붙였습니다", "got": "I named it", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U014", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U015", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "조금 어긋남", "errors": [{"ko": "건춘문 홍예 천장", "got": "On the ceiling", "type": "빠짐"}], "sure": true}}
+{"id": "U016", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U017", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}, "note": "A 끝에 Gyeongbokgung Palace가 어색하게 붙었으나 뜻은 같음"}
+{"id": "U018", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U019", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U020", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U021", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U022", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "허계", "got": "in disguise", "type": "이름을일상어로"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U023", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U024", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U025", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "사신", "got": "reapers", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U026", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "음기", "got": "the sound", "type": "같은소리다른뜻"}, {"ko": "닫아 두고", "got": "usually closed it because it thought", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U027", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U028", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U029", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "군사정변", "got": "military crisis", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U030", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "세종 15년", "got": "King Sejong, and 15", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U031", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U032", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U033", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U034", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U035", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U036", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U037", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "중문", "got": "the Chinese word", "type": "같은소리다른뜻"}, {"ko": "예", "got": "examples", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U038", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "인의예지신 가운데 예", "got": "An example of human understanding", "type": "같은소리다른뜻"}, {"ko": "오행으로 남쪽과 이어져서", "got": "followed by the south", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U039", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}, "note": "A는 주어 I가 덧붙었으나 뜻은 같음"}
+{"id": "U040", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U041", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U042", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U043", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "길", "got": "length", "type": "같은소리다른뜻"}, {"ko": "만들었습니다", "got": "I made it", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U044", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U045", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U046", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "태종", "got": "Taizong", "type": "이름표기틀림"}, {"ko": "끌어들인 것은", "got": "What attracted", "type": "짜임뒤엉킴"}, {"ko": "1426년에 붙었습니다", "got": "was given to the year of 1426", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U047", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U048", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U049", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U050", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U051", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U052", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "곧 조보", "got": "was built soon after Jobo", "type": "같은소리다른뜻"}, {"ko": "만들던 곳", "got": "was built", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U053", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "관보", "got": "Gwanbo (문장 끝에 덧붙음)", "type": "덧붙임"}, {"ko": "임면", "got": "the management Immyeon", "type": "기타"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U054", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U055", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U056", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U057", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U058", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "신하들", "got": "The servants", "type": "기타"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U059", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U060", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U061", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "가마", "got": "kiln", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U062", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U063", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U064", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}, "note": "A는 interviews/messengers로 어색하나 뜻은 통함"}
+{"id": "U065", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U066", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "정", "got": "genuine", "type": "같은소리다른뜻"}, {"ko": "품", "got": "products", "type": "같은소리다른뜻"}, {"ko": "종1품부터 종3품", "got": "1 to 3 types", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U067", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "근정전을 바라보고", "got": "I looked at Geunjeongjeon", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U068", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U069", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U070", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "차일을 치려고", "got": "to hit Chail", "type": "같은소리다른뜻"}, {"ko": "줄을 묶었습니다", "got": "I lined up here", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U071", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U072", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U073", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "천하의 일", "got": "named the world's work Geunjeongjeon", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U074", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U075", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "사신", "got": "messengers", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U076", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U077", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U078", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U079", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U080", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U081", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "밖에서 보면 2층", "got": "The inside ... is on the 2nd floor when viewed from the outside", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U082", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U083", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "중건 때", "got": "during the Gyeongbokgung Palace dynasty", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U084", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U085", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "어좌 뒤에", "got": "After Eojwa", "type": "같은소리다른뜻"}, {"ko": "배경", "got": "in the background 두 번", "type": "덧붙임"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U086", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U087", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U088", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "출목이 여러 개인 공포", "got": "multiple individual Gongpo by Chulmok", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U089", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U090", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "일월오악도", "got": "Sun Moon Oak Do", "type": "이름을일상어로"}, {"ko": "일월곤륜도", "got": "Sun Moon Gong Lun Do", "type": "이름을일상어로"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U091", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "임금이 평소에 정사를 보던", "got": "is the king, which is the usual", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U092", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "정도전이 지었습니다", "got": "Jeong Do-jeon was named", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U093", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "상참과", "got": "the same thing as Sangcham", "type": "짜임뒤엉킴"}, {"ko": "아침 조회", "got": "the same thing happened in the morning", "type": "짜임뒤엉킴"}, {"ko": "(없음)", "got": "Johoe (Morning Assembly of Officials)", "type": "덧붙임"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U094", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U095", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U096", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "정사를 보고", "got": "they watched the event", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U097", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U098", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U099", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "명종 8년", "got": "the 8th year of the 1553 year", "type": "빠짐"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U100", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U101", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}, "note": "A 끝에 Chimjeon 풀이가 덧붙었으나 뜻은 같음"}
+{"id": "U102", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "희정당", "got": "Hee Party", "type": "이름을일상어로"}, {"ko": "강녕전을 해체해서 옮겼고", "got": "dismantled and moved (대상 강녕전이 문장 끝으로 밀림)", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U103", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U104", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U105", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U106", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U107", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U108", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "대조전", "got": "War", "type": "이름을일상어로"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U109", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "후원", "got": "donation", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U110", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U111", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "팔 때", "got": "selling", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U112", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "같은", "got": "the same ... as", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U113", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U114", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U115", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "서른한 단", "got": "thirty", "type": "기타"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U116", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "화마와 악귀를 막는 서수", "got": "Hwama ... and Seosu to prevent evil spirits (화마를 막는 대상이 아니라 새긴 것으로 읽힘)", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "조금 어긋남", "errors": [{"ko": "화마와 악귀를 막는 서수", "got": "Hwama ... and Seosu, which ward off evil spirits (화마를 막는 대상이 아니라 새긴 것으로 읽힘)", "type": "짜임뒤엉킴"}], "sure": true}, "note": "A·B 같은 읽기라 판단 애매"}
+{"id": "U117", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U118", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "전각", "got": "full-angle", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U119", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U120", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "우승지", "got": "the winner", "type": "이름을일상어로"}], "sure": true}, "B": {"meaning": "조금 어긋남", "errors": [{"ko": "짓게", "got": "build", "type": "같은소리다른뜻"}], "sure": true}}
+{"id": "U121", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "돌아가게", "got": "return to it", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U122", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U123", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U124", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U125", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "전각", "got": "square", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U126", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U127", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "자친이 복을 누리기를 바란다", "got": "Jachin means I want to enjoy this blessing", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U128", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "신정왕후, 그러니까 조대비를 위해 지은 대비전", "got": "Sinjeongwanghu ... which is Yangeomeoni in Gojong, or Daebijeon built for Jo Dae-bi", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U129", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "효명세자, 곧 익종의 비", "got": "Sinjeongwanghu is Hyomyeongseja", "type": "짜임뒤엉킴"}, {"ko": "익종", "got": "Xie Jong Bi", "type": "이름표기틀림"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U130", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "익종", "got": "Xiejong", "type": "이름표기틀림"}, {"ko": "삼아 왕위에 올렸는데", "got": "he took ... and ascended the throne", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U131", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "중건", "got": "the project of Gyeongbokgung Palace", "type": "빠짐"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U132", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U133", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U134", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "승하하자", "got": "was changed to Seungha", "type": "동사용어깨짐"}], "sure": true}, "B": {"meaning": "조금 어긋남", "errors": [{"ko": "승하하자", "got": "Seungha (동사 없이 명사로 남음)", "type": "동사용어깨짐"}], "sure": true}}
+{"id": "U135", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U136", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "불로초", "got": "bullocho", "type": "기타"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U137", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "새겼습니다", "got": "is engraved around it, which looks like", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U138", "lang": "en", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "벽사와 장수를 상징하는 ... 서수", "got": "Byeoksa and the cranes that symbolize longevity (벽사가 배치한 것처럼 읽힘)", "type": "짜임뒤엉킴"}], "sure": true}, "B": {"meaning": "조금 어긋남", "errors": [{"ko": "벽사와 장수를 상징하는 ... 서수", "got": "placed Byeoksa and Seosu such as cranes (벽사가 배치한 것처럼 읽힘)", "type": "짜임뒤엉킴"}], "sure": true}, "note": "A·B 같은 읽기라 판단 애매"}
+{"id": "U139", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U140", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U141", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U142", "lang": "en", "A": {"meaning": "틀림", "errors": [{"ko": "만수무강", "got": "praying for no mercy", "type": "같은소리다른뜻"}], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U143", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U144", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U145", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U146", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U147", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U148", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U149", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}
+{"id": "U150", "lang": "en", "A": {"meaning": "맞음", "errors": [], "sure": true}, "B": {"meaning": "맞음", "errors": [], "sure": true}}

@@ -1,0 +1,180 @@
+{"id": "U0001", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0002", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "흥례문", "got": "ฮงเยมุน", "type": "이름표기틀림", "cause": "받아쓰기"}, {"ko": "오문", "got": "อูมุน", "type": "이름표기틀림", "cause": "받아쓰기"}], "sure": true}, "note": "두 이름 모두 받아쓰기에서 틀림"}
+{"id": "U0003", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0004", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "주작", "got": "(없음)", "type": "빠짐", "cause": "번역"}], "sure": true}, "note": ""}
+{"id": "U0005", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "광화문 남쪽 좌우로", "got": "ทางเหนือและใต้ทั้งสองฝั่ง", "type": "덧붙임", "cause": "번역"}], "sure": true}, "note": "북쪽이 덧붙음"}
+{"id": "U0006", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0007", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0008", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0009", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0010", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "2010년 8월 15일에 원래 자리에 목조로 복원한 광화문이 공개됐습니다", "got": "ปี 2010년 8월 15일에 원래 자리에 목조로 복원한 ... 이 공개됐습니다", "type": "언어섞임", "cause": "번역"}], "sure": true}, "note": "한글이 그대로 남음"}
+{"id": "U0011", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0012", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": "heard의 단/탄 오류는 번역에 영향 없음"}
+{"id": "U0013", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "동문", "got": "เป็นศิษย์เก่า(동문=동창)", "type": "같은소리다른뜻", "cause": "번역"}, {"ko": "이름을 붙였습니다", "got": "ฉันตั้งชื่อมัน", "type": "짜임뒤엉킴", "cause": "번역"}, {"ko": "봄을 세운다는 뜻", "got": "(없음)", "type": "빠짐", "cause": "번역"}], "sure": true}, "note": ""}
+{"id": "U0014", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0015", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0016", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "고종 대 건물", "got": "อาคาร(고종 대 빠짐)", "type": "빠짐", "cause": "받아쓰기"}], "sure": true}, "note": ""}
+{"id": "U0017", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0018", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "연추문", "got": "ยองชุมุน", "type": "이름표기틀림", "cause": "받아쓰기"}], "sure": true}, "note": "다른 이름이 같은 이름으로 나옴"}
+{"id": "U0019", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0020", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0021", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0022", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "허계", "got": "ฮวาแก", "type": "이름표기틀림", "cause": "받아쓰기"}], "sure": true}, "note": ""}
+{"id": "U0023", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "철거", "got": "拆ออก", "type": "언어섞임", "cause": "번역"}], "sure": true}, "note": "중국 글자 섞임"}
+{"id": "U0024", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0025", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0026", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "충성", "got": "คุงซอง(กำแพงพระราชวัง)", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "충성 -> 궁성"}
+{"id": "U0027", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0028", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": "heard의 경복군 오류 있으나 번역은 경복궁으로 처리"}
+{"id": "U0029", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "군사정변", "got": "วิกฤตทางทหาร", "type": "기타", "cause": "번역"}], "sure": true}, "note": "쿠데타가 위기로"}
+{"id": "U0030", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0031", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0032", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0033", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0034", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0035", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0036", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0037", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "중문", "got": "เป็นคำภาษาจีน", "type": "같은소리다른뜻", "cause": "번역"}, {"ko": "예", "got": "ตัวอย่าง", "type": "같은소리다른뜻", "cause": "번역"}], "sure": true}, "note": ""}
+{"id": "U0038", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "예", "got": "พระเจ้า", "type": "같은소리다른뜻", "cause": "받아쓰기"}, {"ko": "인의예지신 가운데 예가 오행으로 남쪽과 이어져서", "got": "ในหมู่ประชาชน ความชอบธรรม ความดี และพระเจ้า พระองค์ทรงเข้าร่วมภาคใต้", "type": "짜임뒤엉킴", "cause": "번역"}], "sure": true}, "note": "heard에서 예가 얘로 틀림"}
+{"id": "U0039", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "흥례문(원래 이름은 홍례문)", "got": "ฮึงนเยมุน(원래 이름도 같게 나옴)", "type": "이름표기틀림", "cause": "받아쓰기"}, {"ko": "건륭제", "got": "ควอนยอก (เขตพื้นที่เฉพาะ)", "type": "이름을일상어로", "cause": "받아쓰기"}, {"ko": "이름을 피하는 피휘 때문에 바꿨다", "got": "เปลี่ยนชื่อของจักรพรรดิ...เป็นพีฮวี เพราะพีฮวี", "type": "짜임뒤엉킴", "cause": "번역"}], "sure": true}, "note": ""}
+{"id": "U0040", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0041", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "헐렸습니다", "got": "ได้ไหลผ่าน", "type": "같은소리다른뜻", "cause": "받아쓰기"}, {"ko": "청사 건립 과정에서", "got": "การก่อสร้างอาคารสำนักงานของปี 1915 โชซอนมุลซันกงจินฮเว และ โชซอนชงดกบู", "type": "짜임뒤엉킴", "cause": "번역"}, {"ko": "1915년", "got": "1915년", "type": "언어섞임", "cause": "번역"}], "sure": true}, "note": "철거가 흐름으로, 한글 년 남음"}
+{"id": "U0042", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0043", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "길", "got": "ความยาว", "type": "같은소리다른뜻", "cause": "번역"}, {"ko": "만들었습니다", "got": "ฉันจึงทำให้มัน", "type": "덧붙임", "cause": "번역"}], "sure": true}, "note": "주어 I가 생김"}
+{"id": "U0044", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0045", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0046", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0047", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0048", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "유득공이 쓴", "got": "(없음)", "type": "빠짐", "cause": "받아쓰기"}], "sure": true}, "note": "heard에서 유득공기승으로 틀림"}
+{"id": "U0049", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0050", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0051", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0052", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "기별, 곧 조보", "got": "คีบยอล ประกาศ และ โจโบ", "type": "짜임뒤엉킴", "cause": "받아쓰기"}], "sure": true}, "note": "곧이 곳으로 들림, 같은 것이 둘로 나뉨"}
+{"id": "U0053", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "소식", "got": "การสูญเสีย", "type": "같은소리다른뜻", "cause": "받아쓰기"}, {"ko": "관리 임면", "got": "ฝ่ายจัดการ อิมมยอน", "type": "기타", "cause": "번역"}], "sure": false}, "note": "신료를 ซิลโย로 표기. 태국어 문장 자체가 어색"}
+{"id": "U0054", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0055", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0056", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0057", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0058", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0059", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0060", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0061", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "계단", "got": "ฐานด้านหน้า", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard에서 재단"}
+{"id": "U0062", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "답도", "got": "(이름 없음)", "type": "빠짐", "cause": "받아쓰기"}, {"ko": "경사진", "got": "(없음)", "type": "빠짐", "cause": "받아쓰기"}], "sure": true}, "note": "heard에서 접도, 정사진"}
+{"id": "U0063", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "새", "got": "สิ่งใหม่", "type": "같은소리다른뜻", "cause": "번역"}, {"ko": "상서로운", "got": "น่าเศร้า", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard 상스러운"}
+{"id": "U0064", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0065", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "신년", "got": "ประจำปี", "type": "같은소리다른뜻", "cause": "받아쓰기"}, {"ko": "의례", "got": "การประชุม", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard 1년, 의회"}
+{"id": "U0066", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0067", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "정1품부터 정9품까지", "got": "ตั้งแต่ 1 ถึง 9 รายการ", "type": "짜임뒤엉킴", "cause": "받아쓰기"}, {"ko": "종1품부터 종3품까지", "got": "รายการที่ 1 ถึง 3 ประเภท", "type": "짜임뒤엉킴", "cause": "번역"}], "sure": true}, "note": "정/종 구분이 사라짐"}
+{"id": "U0068", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0069", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0070", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "비", "got": "(없음)", "type": "빠짐", "cause": "받아쓰기"}, {"ko": "행사 때", "got": "(없음)", "type": "빠짐", "cause": "받아쓰기"}], "sure": true}, "note": ""}
+{"id": "U0071", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0072", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0073", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "정도전이", "got": "(없음)", "type": "빠짐", "cause": "받아쓰기"}, {"ko": "구절", "got": "อู-กยอล", "type": "이름표기틀림", "cause": "받아쓰기"}], "sure": true}, "note": "heard 동전이, 우결"}
+{"id": "U0074", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "다포계", "got": "(없음)", "type": "빠짐", "cause": "받아쓰기"}, {"ko": "(원문에 없음)", "got": "บน ทับโด ครับ", "type": "덧붙임", "cause": "받아쓰기"}], "sure": true}, "note": "heard 근정전원 답도에"}
+{"id": "U0075", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "사신", "got": "ผู้ส่งสาร", "type": "같은소리다른뜻", "cause": "번역"}, {"ko": "현무", "got": "ฮยุนโม", "type": "이름표기틀림", "cause": "받아쓰기"}, {"ko": "주작", "got": "จูจาคุ", "type": "이름표기틀림", "cause": "번역"}], "sure": false}, "note": "주작 표기 확신 못함"}
+{"id": "U0076", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "십이지신상", "got": "รูปสัตว์เทพ", "type": "빠짐", "cause": "받아쓰기"}], "sure": true}, "note": "heard 곳곳에지 신상"}
+{"id": "U0077", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "무쇠", "got": "ไร้สี", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard 무색"}
+{"id": "U0078", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0079", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "신료들의 하례, 외국 사신 접견", "got": "การสัมภาษณ์ ... ฮารเย ของทูตต่างประเทศ ซิลโย", "type": "짜임뒤엉킴", "cause": "번역"}], "sure": false}, "note": "세 의식이 뒤섞임"}
+{"id": "U0080", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0081", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0082", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0083", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "중건 때", "got": "(없음) 끝에 จุงงแด", "type": "빠짐", "cause": "받아쓰기"}], "sure": true}, "note": "heard 중건대"}
+{"id": "U0084", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "보좌", "got": "หมวก", "type": "같은소리다른뜻", "cause": "받아쓰기"}, {"ko": "마련하고", "got": "ฉันเตรียม", "type": "덧붙임", "cause": "번역"}], "sure": true}, "note": "heard 모자"}
+{"id": "U0085", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "용머리", "got": "สี่ดวงตา", "type": "같은소리다른뜻", "cause": "받아쓰기"}, {"ko": "일월오봉병을 배경으로", "got": "อีรโวโรบงบยอง อยู่เบื้องหลัง(삼절병 수식으로 뒤바뀜)", "type": "짜임뒤엉킴", "cause": "번역"}, {"ko": "두었습니다", "got": "ฉันได้วาง", "type": "덧붙임", "cause": "번역"}], "sure": true}, "note": "heard 눈머리"}
+{"id": "U0086", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "보개", "got": "น้ำหนัก", "type": "같은소리다른뜻", "cause": "받아쓰기"}, {"ko": "쌍룡", "got": "เกรด", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard 무게, 학년"}
+{"id": "U0087", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "해, 달, 물", "got": "(없음)", "type": "빠짐", "cause": "받아쓰기"}], "sure": true}, "note": "heard 해 잘"}
+{"id": "U0088", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "보개", "got": "โก", "type": "이름표기틀림", "cause": "받아쓰기"}], "sure": true}, "note": "heard 고는"}
+{"id": "U0089", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0090", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "일월오악도, 일월곤륜도", "got": "มกราคม โอ๊ค / มกราคม คอนกรุนด์", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard가 일월 오 악도로 띄어 적힘"}
+{"id": "U0091", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0092", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "정도전이 지었습니다", "got": "ช็อง โด-จ็อน (ชื่อ ... ตั้งชื่อว่า ช็อง โด-จ็อน)", "type": "짜임뒤엉킴", "cause": "번역"}], "sure": true}, "note": "지은 사람이 이름 자체처럼 나옴"}
+{"id": "U0093", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "업무 보고", "got": "ซึ่งเป็นการรายงานงาน(경연에 붙음)", "type": "짜임뒤엉킴", "cause": "번역"}], "sure": true}, "note": ""}
+{"id": "U0094", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0095", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0096", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0097", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": "heard 창건들, 번역은 창고로 처리"}
+{"id": "U0098", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": false}, "note": "어순이 어색한 태국어"}
+{"id": "U0099", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0100", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "강녕은 ... 오복 가운데 하나", "got": "โอบก ที่กล่าวถึงใน ซอกยอง ของ คังนยองจอน", "type": "짜임뒤엉킴", "cause": "받아쓰기"}], "sure": true}, "note": "heard 강녕전 서경에, 은 빠짐"}
+{"id": "U0101", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0102", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0103", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0104", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0105", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0106", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "태괘", "got": "ตำแหน่ง", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard 태위"}
+{"id": "U0107", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0108", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0109", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "후원", "got": "เงินบริจาค", "type": "같은소리다른뜻", "cause": "번역"}], "sure": true}, "note": ""}
+{"id": "U0110", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0111", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "경회루", "got": "Kyung-ae", "type": "이름표기틀림", "cause": "받아쓰기"}, {"ko": "팔 때", "got": "ขาย", "type": "같은소리다른뜻", "cause": "번역"}, {"ko": "전합니다", "got": "กล่าวว่า(주어가 Kyung-ae)", "type": "짜임뒤엉킴", "cause": "번역"}], "sure": true}, "note": "로마자가 태국어 문장에 섞임"}
+{"id": "U0112", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0113", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "함월지", "got": "ฮามอจี", "type": "이름표기틀림", "cause": "받아쓰기"}, {"ko": "낙하담", "got": "นักฮาดา", "type": "이름표기틀림", "cause": "받아쓰기"}], "sure": true}, "note": ""}
+{"id": "U0114", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "네 기", "got": "(없음)", "type": "빠짐", "cause": "받아쓰기"}], "sure": true}, "note": "heard 내 귀"}
+{"id": "U0115", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0116", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "악귀", "got": "เครื่องดนตรี", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard 악기"}
+{"id": "U0117", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "네 기", "got": "(없음)", "type": "빠짐", "cause": "받아쓰기"}], "sure": true}, "note": "heard 내기"}
+{"id": "U0118", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0119", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0120", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "김돈", "got": "กึนดน", "type": "이름표기틀림", "cause": "받아쓰기"}, {"ko": "짓게 했고", "got": "ตรวจรวบรวม", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard 낀 돈, 집계했고"}
+{"id": "U0121", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "산 모형 안에 기륜을 두고", "got": "คีรยุน ซึ่งเป็นแบบจำลองภูเขาที่ทำจากกระดาษ", "type": "짜임뒤엉킴", "cause": "받아쓰기"}], "sure": true}, "note": "heard 산 모형의 기륜"}
+{"id": "U0122", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "시보장치", "got": "อุปกรณ์ระยะ 15 ก้าว", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard 15보장치"}
+{"id": "U0123", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0124", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "복원품", "got": "ผลิตภัณฑ์เพื่อสุขภาพ", "type": "같은소리다른뜻", "cause": "받아쓰기"}, {"ko": "보실 수", "got": "สูญหายไป", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard 보건품, 소실 수"}
+{"id": "U0125", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0126", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0127", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0128", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "자경전은 ... 신정왕후 ... 위해 지은 대비전", "got": "จากยองจอน คือ ชินจ็องวังฮู(건물이 사람과 같다고 나옴)", "type": "짜임뒤엉킴", "cause": "번역"}, {"ko": "지은", "got": "ฉันสร้าง", "type": "덧붙임", "cause": "번역"}], "sure": true}, "note": ""}
+{"id": "U0129", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0130", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0131", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0132", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "청연루", "got": "ชองยางรู", "type": "이름표기틀림", "cause": "받아쓰기"}], "sure": true}, "note": "heard 청양루"}
+{"id": "U0133", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0134", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "1890년", "got": "1890년", "type": "언어섞임", "cause": "번역"}], "sure": true}, "note": "한글 년 남음"}
+{"id": "U0135", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0136", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "산", "got": "(없음)", "type": "빠짐", "cause": "받아쓰기"}], "sure": true}, "note": "heard 해 삼"}
+{"id": "U0137", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0138", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "장수", "got": "สถานที่", "type": "같은소리다른뜻", "cause": "받아쓰기"}, {"ko": "학", "got": "เครน", "type": "같은소리다른뜻", "cause": "번역"}], "sure": false}, "note": "เครน이 새를 가리키는지 확신 못함"}
+{"id": "U0139", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0140", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "연기가 빠지는", "got": "หล่นลงมา", "type": "짜임뒤엉킴", "cause": "받아쓰기"}], "sure": true}, "note": "heard 연가가 빠지는 연가"}
+{"id": "U0141", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0142", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "장수를 비는 글자", "got": "ตัวอักษรที่เว้นตำแหน่งไว้", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard 장소를 비는"}
+{"id": "U0143", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0144", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0145", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0146", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0147", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0148", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "유구", "got": "ยูгу", "type": "언어섞임", "cause": "번역"}], "sure": true}, "note": "키릴 문자 섞임"}
+{"id": "U0149", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "유구", "got": "ยูгу", "type": "언어섞임", "cause": "번역"}], "sure": true}, "note": "키릴 문자 섞임"}
+{"id": "U0150", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0151", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0152", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0153", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0154", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0155", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0156", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0157", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0158", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0159", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": false}, "note": "2층 마루를 ชั้นพื้นยกสองชั้น으로 옮긴 것이 어색함"}
+{"id": "U0160", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0161", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "향원지", "got": "ฮยังวอนจอง", "type": "이름표기틀림", "cause": "받아쓰기"}], "sure": true}, "note": "heard 향원정 가운데"}
+{"id": "U0162", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0163", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0164", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "벤 목재", "got": "การต่อเติมคาน", "type": "같은소리다른뜻", "cause": "받아쓰기"}], "sure": true}, "note": "heard 복제"}
+{"id": "U0165", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0166", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": "heard에서 전기회사가 전기등소로 틀렸으나 뜻에는 큰 영향 없음"}
+{"id": "U0167", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "촉광", "got": "ตัวเร่งปฏิกิริยา", "type": "같은소리다른뜻", "cause": "번역"}, {"ko": "16촉광 백열등 750개", "got": "อุปกรณ์ 750 เครื่อง รวมถึง...หลอดไส้ 16 ตัว", "type": "짜임뒤엉킴", "cause": "번역"}], "sure": true}, "note": ""}
+{"id": "U0168", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "물로 발전해서", "got": "พัฒนาเป็นน้ำ", "type": "같은소리다른뜻", "cause": "번역"}, {"ko": "향원지", "got": "ฮยังวอนจอง", "type": "이름표기틀림", "cause": "받아쓰기"}], "sure": true}, "note": ""}
+{"id": "U0169", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "향원지 남쪽", "got": "ทางทิศใต้ของ ฮยังวอนจอง", "type": "이름표기틀림", "cause": "받아쓰기"}], "sure": true}, "note": "heard 향원정"}
+{"id": "U0170", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0171", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "전각", "got": "สี่เหลี่ยมจัตุรัส", "type": "같은소리다른뜻", "cause": "번역"}, {"ko": "관을 모시는 빈전으로 쓰였습니다", "got": "ถูกใช้เป็น ... พินจอน ในการสร้างโลงศพ", "type": "짜임뒤엉킴", "cause": "번역"}], "sure": true}, "note": ""}
+{"id": "U0172", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0173", "lang": "th", "A": {"meaning": "틀림", "errors": [{"ko": "문경전", "got": "มุงยอง", "type": "이름표기틀림", "cause": "번역"}, {"ko": "회안전", "got": "สงครามฮั่น", "type": "이름을일상어로", "cause": "받아쓰기"}], "sure": true}, "note": "heard 회한전"}
+{"id": "U0174", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0175", "lang": "th", "A": {"meaning": "조금 어긋남", "errors": [{"ko": "빈전으로 처음 쓰인 것", "got": "เริ่มใช้ชื่อ พินจอน เป็นครั้งแรก", "type": "기타", "cause": "번역"}], "sure": false}, "note": "쓰였다 -> 이름을 쓰기 시작했다로 읽힘"}
+{"id": "U0176", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0177", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0178", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0179", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}
+{"id": "U0180", "lang": "th", "A": {"meaning": "맞음", "errors": [], "sure": true}, "note": ""}

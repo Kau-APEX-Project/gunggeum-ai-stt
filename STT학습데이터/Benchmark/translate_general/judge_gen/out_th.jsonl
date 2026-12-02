@@ -1,0 +1,87 @@
+{"id":"U052_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"곧 조보","got":"และในไม่ช้า โจโบ","type":"같은소리다른뜻"}],"sure":false},"B":{"meaning":"맞음","errors":[],"sure":true},"note":"A는 곧(soon)으로 읽어 기별=조보 관계가 깨짐"}
+{"id":"U054_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":false},"B":{"meaning":"맞음","errors":[],"sure":true},"note":"A 개방형이 แผนเปิด로 어색"}
+{"id":"U055_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U101_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"경성전","got":"แสง คยองซองจอน","type":"덧붙임"},{"ko":"같은 부속 침전","got":"…ชิมจอน (끝에 붙은 조각)","type":"기타"}],"sure":false},"B":{"meaning":"조금 어긋남","errors":[{"ko":"경성전","got":"เรือนตะวันออก คยองซองจอน","type":"덧붙임"}],"sure":false}}
+{"id":"U102_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"틀림","errors":[{"ko":"강녕전을 해체해서 옮겼고, 그 부재로 희정당을 지었습니다","got":"รื้อถอนและย้ายไปที่ คังนยองจอน และปาร์ตี้ฮีจอง","type":"짜임뒤엉킴"},{"ko":"희정당","got":"ปาร์ตี้ฮีจอง","type":"이름을일상어로"}],"sure":true}}
+{"id":"U103_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"터","got":"เว็บไซต์","type":"같은소리다른뜻"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U104_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U118_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"전각","got":"จัตุรัส","type":"같은소리다른뜻"}],"sure":true}}
+{"id":"U119_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U120_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"우승지","got":"ผู้ชนะ","type":"같은소리다른뜻"},{"ko":"이 글","got":"โพสต์นี้","type":"기타"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":false},"note":"B 지은=สร้าง는 쓰다보다 만들다에 가까워 약간 어색"}
+{"id":"U121_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"돌아가게 한","got":"ทำให้มันกลับสู่พลังของน้ำ","type":"동사용어깨짐"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U122_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"4단/5단","got":"ระยะที่ 5 / ขั้นตอนที่ 4","type":"기타"}],"sure":false},"note":"단(층)을 단계/차수로 옮김"}
+{"id":"U123_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U144_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U145_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U146_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U148_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"유구","got":"ยูгу","type":"언어섞임"}],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"유구","got":"ยูгу","type":"언어섞임"}],"sure":true},"note":"키릴 문자 혼입(양쪽 동일)"}
+{"id":"U149_v","lang":"th","A":{"meaning":"틀림","errors":[{"ko":"지금은 건청궁 동쪽에 따로 보존","got":"คอนชองกุง ถูกเก็บแยกต่างหากทางด้านทิศตะวันออก","type":"짜임뒤엉킴"},{"ko":"복원에는 쓰지 못했습니다","got":"ฉันไม่สามารถใช้มัน","type":"기타"},{"ko":"유구","got":"ยูгу","type":"언어섞임"}],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"유구","got":"ยูгу","type":"언어섞임"}],"sure":true}}
+{"id":"U150_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"단일 평면으로는","got":"บนชั้นเดียว","type":"기타"}],"sure":false}}
+{"id":"U151_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"신하들","got":"เจ้าของเขา","type":"같은소리다른뜻"},{"ko":"외국 사신","got":"ผู้ส่งสารต่างชาติ","type":"기타"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U152_v","lang":"th","A":{"meaning":"틀림","errors":[{"ko":"공조판서","got":"คณะกรรมการปรับอากาศ","type":"이름을일상어로"},{"ko":"명령해서","got":"ฉันสั่ง","type":"짜임뒤엉킴"},{"ko":"태종","got":"ไทซง","type":"이름표기틀림"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U153_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"양녕대군","got":"หยางยองแดกุน","type":"이름표기틀림"},{"ko":"하륜","got":"ฮา ลุน","type":"이름표기틀림"}],"sure":false}}
+{"id":"U154_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U155_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U156_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U157_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"청동용 한 마리가 나왔습니다","got":"มีทองสัมฤทธิ์ออกมา","type":"빠짐"}],"sure":true}}
+{"id":"U158_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U159_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"틀림","errors":[{"ko":"중궁","got":"พระราชวังกลาง","type":"이름을일상어로"},{"ko":"내진","got":"เขตต้านทานแผ่นดินไหว","type":"같은소리다른뜻"},{"ko":"외진","got":"พื้นที่ห่างไกล","type":"같은소리다른뜻"}],"sure":true}}
+{"id":"U160_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"고종 4년","got":"ในเมืองโกจง 4","type":"같은소리다른뜻"}],"sure":true}}
+{"id":"U172_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U175_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U176_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"을미사변으로 시해된","got":"ซึ่งเปลี่ยนเป็น อึลมีซาบย็อน","type":"짜임뒤엉킴"}],"sure":false},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U178_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U179_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U180_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U181_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"틀림","errors":[{"ko":"반대 상소를 올렸습니다","got":"ได้เพิ่มคะแนนตรงกันข้าม ซังโซ","type":"동사용어깨짐"},{"ko":"전각","got":"จัตุรัส","type":"같은소리다른뜻"}],"sure":true}}
+{"id":"U182_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U183_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"사대부 집","got":"บ้านพ่อทูนหัวสี่","type":"같은소리다른뜻"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U184_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U185_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U186_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":false},"B":{"meaning":"맞음","errors":[],"sure":true},"note":"A에 복원 앞 말더듬 조각 พร 남음"}
+{"id":"U187_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"외국 사신","got":"ผู้ส่งสารต่างชาติ","type":"기타"}],"sure":false}}
+{"id":"U188_v","lang":"th","A":{"meaning":"틀림","errors":[{"ko":"북송","got":"เพลงภาคเหนือ","type":"같은소리다른뜻"},{"ko":"미불","got":"ที่ยังไม่ได้เขียน","type":"이름을일상어로"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U189_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":false},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U190_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"팔우정","got":"อาร์ม พารูจอง","type":"덧붙임"}],"sure":false}}
+{"id":"U191_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"북카페","got":"ร้านหนังสือ","type":"기타"}],"sure":true}}
+{"id":"U192_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"집현전이 있었다는 것","got":"มี ชิพฮยอนจอน ที่ พระเจ้าเซจง?","type":"짜임뒤엉킴"}],"sure":false}}
+{"id":"U193_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"맡았대요","got":"ฉันเป็นผู้รับผิดชอบ","type":"짜임뒤엉킴"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U195_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"이어받았습니다","got":"ถูกยึดครอง","type":"동사용어깨짐"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U197_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U198_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U199_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U200_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"외소주방","got":"ห้องครัวแยกต่างหากใน แนโซจูบัง / ในครัวต่างประเทศ","type":"이름을일상어로"},{"ko":"만들었고요","got":"ฉันทำ","type":"짜임뒤엉킴"}],"sure":false},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U201_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"생물방","got":"ห้องปรุงอาหารพิเศษ","type":"이름을일상어로"}],"sure":false},"B":{"meaning":"조금 어긋남","errors":[{"ko":"생물방","got":"ห้องชีวภาพ","type":"이름을일상어로"},{"ko":"떡","got":"โมจิ","type":"기타"},{"ko":"만들었습니다","got":"ฉันทำ","type":"짜임뒤엉킴"}],"sure":false},"note":"원문 생물방은 생과방의 받아쓰기 오류로 보임"}
+{"id":"U202_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"곳 곳간","got":"และที่ตั้ง","type":"덧붙임"}],"sure":false}}
+{"id":"U203_v","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"고증했습니다","got":"ปัจจุบันได้รับการทดสอบด้วยวัสดุ","type":"동사용어깨짐"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"U204_v","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"N201","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"장예원 / 형조","got":"Jangyeowon / Hyeongjo","type":"언어섞임"}],"sure":true},"B":{"meaning":"틀림","errors":[{"ko":"장예원하고 형조","got":"Jang Ye-won และพี่ชายของเธอ","type":"이름을일상어로"},{"ko":"노비 문서","got":"เอกสารโนบิ","type":"언어섞임"}],"sure":true}}
+{"id":"N202","lang":"th","A":{"meaning":"틀림","errors":[{"ko":"장악원 악공들","got":"คนร้ายของจางากวน","type":"같은소리다른뜻"},{"ko":"악학궤범","got":"ดักอันตรายร้าย","type":"이름을일상어로"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"N203","lang":"th","A":{"meaning":"틀림","errors":[{"ko":"자리를 내놓던 날","got":"เสนอที่นั่งของเขา","type":"동사용어깨짐"},{"ko":"말렸대요","got":"ดุ้งเขา","type":"동사용어깨짐"},{"ko":"박팽년","got":"Park Pang-yeon","type":"언어섞임"}],"sure":false},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"N204","lang":"th","A":{"meaning":"틀림","errors":[{"ko":"박팽년","got":"พาร์ค ปังฮยอน","type":"이름표기틀림"},{"ko":"사육신","got":"ชูริคุชิน","type":"이름표기틀림"},{"ko":"계획이 들통나서","got":"แผนนั้นก็หมดไป","type":"동사용어깨짐"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"N205","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"N206","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"무관","got":"(빠짐)","type":"빠짐"},{"ko":"일본 낭인들","got":"วายร้ายญี่ปุ่น","type":"이름을일상어로"},{"ko":"홍계훈","got":"ฮงเก้ฮูน","type":"이름표기틀림"}],"sure":false},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"N207","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"N208","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"틀림","errors":[{"ko":"러시아 공사","got":"บริษัท เวเบอร์ ของรัสเซีย","type":"같은소리다른뜻"},{"ko":"방 구실도 했다","got":"ห้องแกล้งทำเป็นต้อนรับแขก","type":"같은소리다른뜻"}],"sure":true}}
+{"id":"N209","lang":"th","A":{"meaning":"틀림","errors":[{"ko":"허목","got":"(빠짐)","type":"빠짐"},{"ko":"송시열하고 허목이 맞붙었는데요","got":"ซาอิบิแม่เลี้ยงของเธอก็ปะทะกับซอง ซิ ยออล","type":"짜임뒤엉킴"},{"ko":"기해예송","got":"Kihae Yesong","type":"언어섞임"},{"ko":"쓰던 곳","got":"ฉันเคยใช้","type":"짜임뒤엉킴"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"N214","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"순제","got":"ชุนจิ","type":"이름표기틀림"}],"sure":false}}
+{"id":"N215","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"서운관","got":"โซนกวาน / Seoul-gwan","type":"이름표기틀림"}],"sure":true}}
+{"id":"N216","lang":"th","A":{"meaning":"틀림","errors":[{"ko":"측우기","got":"(빠짐, 세자가 비를 처음 쟀다고 함)","type":"빠짐"},{"ko":"먼저 생각했대요","got":"เป็นคนแรกที่วัด","type":"짜임뒤엉킴"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":false}}
+{"id":"N218","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"군국기무처에서 개혁을 이끈","got":"ปฏิรูปในปี 1894 และ คุนกุกกีมูชอ","type":"짜임뒤엉킴"},{"ko":"총재","got":"ผู้ว่าการ","type":"기타"}],"sure":false}}
+{"id":"N219","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"학사","got":"ปริญญาตรี","type":"같은소리다른뜻"},{"ko":"해례본","got":"ฮาเย-บอน","type":"이름표기틀림"}],"sure":true}}
+{"id":"N220","lang":"th","A":{"meaning":"틀림","errors":[{"ko":"전형필","got":"จ็องปิล","type":"이름표기틀림"},{"ko":"구해서","got":"บันทึกหนังสือเล่มนี้","type":"동사용어깨짐"},{"ko":"해례본","got":"เวอร์ชัน Hae-rye","type":"언어섞임"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"N221","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"문효세자","got":"Moon Hyo-seja","type":"언어섞임"}],"sure":true}}
+{"id":"N223","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"틀림","errors":[{"ko":"간택해서 들였답니다","got":"ฉันซื้อ เซจาบิน","type":"동사용어깨짐"}],"sure":true}}
+{"id":"N224","lang":"th","A":{"meaning":"틀림","errors":[{"ko":"이황이 성학십도를 올린","got":"Lee Hwang ได้ยกเลิก พระมหากษัตริย์ ใหม่เป็นหนังสือ","type":"짜임뒤엉킴"},{"ko":"성학십도","got":"(빠짐)","type":"빠짐"},{"ko":"세자는 서연에 나가 공부했는데요","got":"ฉันเรียนที่ ทงกุง ถึง เซจา","type":"짜임뒤엉킴"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"N225","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"사옹원","got":"แซ็องวอน","type":"이름표기틀림"}],"sure":false}}
+{"id":"N226","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"기능보유자","got":"ผู้ถืออาหารในคอร์ท","type":"동사용어깨짐"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"N227","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"무신진찬의궤","got":"บันทึกนั้นไม่น่าเชื่อ","type":"이름을일상어로"}],"sure":false},"B":{"meaning":"조금 어긋남","errors":[{"ko":"무신진찬의궤","got":"อึยมูชินชัน","type":"이름표기틀림"}],"sure":false}}
+{"id":"N228","lang":"th","A":{"meaning":"맞음","errors":[],"sure":false},"B":{"meaning":"틀림","errors":[{"ko":"실록","got":"วารสารพจนานุกรม","type":"같은소리다른뜻"},{"ko":"의녀","got":"ผู้หญิงคนชอบธรรม","type":"같은소리다른뜻"},{"ko":"대장금","got":"Dae Jang Geum","type":"언어섞임"}],"sure":true}}
+{"id":"N229","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"박문국","got":"Park Mun-guk","type":"언어섞임"}],"sure":true}}
+{"id":"N230","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"참석하게 했습니다","got":"ฉันขอให้พวกเขา","type":"짜임뒤엉킴"}],"sure":false}}
+{"id":"N231","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"열하일기","got":"ไดอารี่ที่สิบเอ็ด","type":"같은소리다른뜻"}],"sure":true}}
+{"id":"N232","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"글","got":"โพสต์ / จดหมาย","type":"같은소리다른뜻"}],"sure":false}}
+{"id":"N234","lang":"th","A":{"meaning":"틀림","errors":[{"ko":"문종이 승하했는데요","got":"มูนจงไปจาก พระราชวังคย็องบก เป็น ซึงฮา","type":"동사용어깨짐"},{"ko":"어린 아들을 부탁했다","got":"ได้ถามคิม จงซอ ให้ลูกชายหนุ่มหนึ่ง","type":"동사용어깨짐"}],"sure":true},"B":{"meaning":"맞음","errors":[],"sure":true}}
+{"id":"N237","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"이조","got":"กรมพิธีการ","type":"기타"}],"sure":true},"B":{"meaning":"틀림","errors":[{"ko":"이조가, 병조가 맡았고요","got":"ลีโจเป็นผู้รับผิดชอบการทักทายอย่างเป็นทางการ และ Byeong-jo","type":"이름을일상어로"}],"sure":true}}
+{"id":"N239","lang":"th","A":{"meaning":"맞음","errors":[],"sure":true},"B":{"meaning":"조금 어긋남","errors":[{"ko":"서재필","got":"Seo Jae-pil","type":"언어섞임"}],"sure":true}}
+{"id":"N240","lang":"th","A":{"meaning":"조금 어긋남","errors":[{"ko":"비변사등록","got":"การลงทะเบียน พีบยอนซา","type":"이름을일상어로"}],"sure":false},"B":{"meaning":"맞음","errors":[],"sure":true}}

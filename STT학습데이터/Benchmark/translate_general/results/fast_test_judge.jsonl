@@ -1,0 +1,120 @@
+{"id": "U128", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U128", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U128", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U128", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U293", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U293", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U293", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U293", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U298", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U298", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U298", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U298", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U276", "lang": "en", "tier": "fast", "meaning": "조금 어긋남", "note": "어진 성품을 어진(임금 초상화)으로 읽음", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U276", "lang": "en", "tier": "default", "meaning": "조금 어긋남", "note": "어진 성품을 어진(임금 초상화)으로 읽음", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U276", "lang": "th", "tier": "fast", "meaning": "조금 어긋남", "note": "어진 성품을 어진(임금 초상화)으로 읽음", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U276", "lang": "th", "tier": "default", "meaning": "조금 어긋남", "note": "어진 성품을 어진(임금 초상화)으로 읽음", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U005", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U005", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U005", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U005", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U257", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U257", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U257", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U257", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U266", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U266", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U266", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U266", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U003", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U003", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U003", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U003", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U044", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U044", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U044", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U044", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U067", "lang": "en", "tier": "fast", "meaning": "조금 어긋남", "note": "'근정전을 바라보고'가 빠져 오른쪽 기준이 바뀜", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U067", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U067", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U067", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U074", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U074", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U074", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U074", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U086", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U086", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U086", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U086", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U096", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U096", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U096", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U096", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U222", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U222", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U222", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U222", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U256", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U256", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U256", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U256", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U258", "lang": "en", "tier": "fast", "meaning": "조금 어긋남", "note": "국문(심문)을 반포한 것으로 옮김", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U258", "lang": "en", "tier": "default", "meaning": "조금 어긋남", "note": "국문(심문)을 반포한 것으로 옮김", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U258", "lang": "th", "tier": "fast", "meaning": "조금 어긋남", "note": "국문(심문)을 반포한 것으로 옮김", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U258", "lang": "th", "tier": "default", "meaning": "조금 어긋남", "note": "국문(심문)을 반포한 것으로 옮김", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U264", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U264", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U264", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U264", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U017", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U017", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U017", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U017", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U028", "lang": "en", "tier": "fast", "meaning": "조금 어긋남", "note": "경복궁을 책 이름에서 떼어 지반 높이에 붙임", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U028", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U028", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U028", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U041", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U041", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U041", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U041", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U059", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U059", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U059", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U059", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U064", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U064", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U064", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U064", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U065", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U065", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U065", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U065", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U072", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U072", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U072", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U072", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U079", "lang": "en", "tier": "fast", "meaning": "조금 어긋남", "note": "신료들의 하례 → 신료를 위한 하례", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U079", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U079", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U079", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U080", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U080", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U080", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U080", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U093", "lang": "en", "tier": "fast", "meaning": "조금 어긋남", "note": "아침 조회인 상참을 조회와 상참 둘로 나눔", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U093", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U093", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U093", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U094", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U094", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U094", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U094", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U105", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U105", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U105", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U105", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U112", "lang": "en", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U112", "lang": "en", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": true}
+{"id": "U112", "lang": "th", "tier": "fast", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
+{"id": "U112", "lang": "th", "tier": "default", "meaning": "맞음", "note": "", "judge": "Opus 5.5 직접", "sure": false}
